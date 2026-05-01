@@ -1,0 +1,23 @@
+# Reference material is intentionally kept outside version control
+Research Paper.pdf
+Slides.pptx
+
+# Downloaded datasets and generated training artifacts
+WELFake_Dataset.csv
+WELFake_preprocessed.csv
+glove/
+*.h5
+*.keras
+*.joblib
+
+# Python and notebook caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Local environments and editor files
+.venv/
+venv/
+.env
+.vscode/
+.idea/
