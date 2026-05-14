@@ -1,0 +1,16 @@
+dash
+dash-bootstrap-components
+gensim
+jupyter
+langdetect
+matplotlib
+nltk
+numpy
+pandas
+plotly
+scikit-learn
+scipy
+seaborn
+tensorflow
+tqdm
+wordcloud
